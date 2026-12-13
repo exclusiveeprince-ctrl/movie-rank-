@@ -1,0 +1,76 @@
+Got it—you want a **web page**. Here’s a complete HTML page with CSS that displays a ranked top-ten movie list. Save it as `index.html` and open it in a browser.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top 10 Movies</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: Arial, sans-serif;
+      color: #f5f5f5;
+      background: #141414;
+    }
+
+    main {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      color: #f5c518;
+      text-align: center;
+    }
+
+    p {
+      color: #bbbbbb;
+      text-align: center;
+    }
+
+    ol {
+      padding: 0;
+      list-style: none;
+      counter-reset: movies;
+    }
+
+    li {
+      counter-increment: movies;
+      margin: 12px 0;
+      padding: 18px;
+      background: #242424;
+      border-radius: 8px;
+    }
+
+    li::before {
+      content: counter(movies, decimal-leading-zero);
+      margin-right: 16px;
+      color: #f5c518;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Top 10 Movies</h1>
+    <p>A list of widely acclaimed films</p>
+
+    <ol>
+      <li>The Shawshank Redemption</li>
+      <li>The Godfather</li>
+      <li>The Dark Knight</li>
+      <li>The Godfather Part II</li>
+      <li>12 Angry Men</li>
+      <li>Schindler's List</li>
+      <li>The Lord of the Rings: The Return of the King</li>
+      <li>Pulp Fiction</li>
+      <li>The Good, the Bad and the Ugly</li>
+      <li>Forrest Gump</li>
+    </ol>
+  </main>
+</body>
+</html>
+```
