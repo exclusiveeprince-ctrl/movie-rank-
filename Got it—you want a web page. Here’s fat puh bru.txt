@@ -1,5 +1,3 @@
-Got it—you want a **web page**. Here’s a complete HTML page with CSS that displays a ranked top-ten movie list. Save it as `index.html` and open it in a browser.
-
 ```html
 <!DOCTYPE html>
 <html lang="en">
